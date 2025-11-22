@@ -1,0 +1,6 @@
+{
+  "2DAssetPath": "Place2DAssetsHere",
+  "MaxImageSize": 8192,
+  "PowerOf2Checking": true,
+  "BannedColors": ["#000000", "#FF0000"]
+}
